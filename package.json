@@ -1,0 +1,20 @@
+{
+  "name": "opencode-tmux-window-rename",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that auto-renames tmux windows to match session titles",
+  "main": "index.js",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tmux",
+    "window",
+    "rename",
+    "session"
+  ],
+  "license": "MIT",
+  "author": "xiahan4956",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiahan4956/opencode-tmux-window-rename.git"
+  }
+}
